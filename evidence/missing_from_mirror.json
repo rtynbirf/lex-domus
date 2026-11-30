@@ -1,0 +1,16 @@
+{
+ "mirror_dir_count": 76,
+ "api_count": 86,
+ "missing": [
+  "dogovor",
+  "factum",
+  "genesis-v05",
+  "global-practice-atlas",
+  "inv-automat",
+  "meta",
+  "meta-layer-kit",
+  "nemoy-svidetel",
+  "noosetka",
+  "relomat"
+ ]
+}

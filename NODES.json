@@ -1,0 +1,608 @@
+{
+ "spec": "lex-domus-nodes-v1",
+ "total": 86,
+ "nodes": [
+  {
+   "name": ".github",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:17:42Z",
+   "size_kb": 6501
+  },
+  {
+   "name": "H-PE11-PHOENIX",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:18:18Z",
+   "size_kb": 17343
+  },
+  {
+   "name": "POLYMATH-ATLAS-GESTALT-CANON",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:17:34Z",
+   "size_kb": 3734
+  },
+  {
+   "name": "agryp",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:20:53Z",
+   "size_kb": 4357
+  },
+  {
+   "name": "assembly-protocol",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:17:43Z",
+   "size_kb": 3461
+  },
+  {
+   "name": "cell-rs",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:18:08Z",
+   "size_kb": 5583
+  },
+  {
+   "name": "cell-swarm",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:18:10Z",
+   "size_kb": 6737
+  },
+  {
+   "name": "cell65-host",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:20:27Z",
+   "size_kb": 6950
+  },
+  {
+   "name": "code",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:18:56Z",
+   "size_kb": 2008
+  },
+  {
+   "name": "combain-v2",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:21:32Z",
+   "size_kb": 2960
+  },
+  {
+   "name": "commons",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:18:00Z",
+   "size_kb": 8422
+  },
+  {
+   "name": "dogovor",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:20:01Z",
+   "size_kb": 2803
+  },
+  {
+   "name": "domovenok",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:21:18Z",
+   "size_kb": 4475
+  },
+  {
+   "name": "domovoy",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:19:24Z",
+   "size_kb": 19231
+  },
+  {
+   "name": "domovoy-ritual",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:18:11Z",
+   "size_kb": 2623
+  },
+  {
+   "name": "domovoy-tweaker",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:46Z",
+   "size_kb": 6841
+  },
+  {
+   "name": "door-zero",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:19:44Z",
+   "size_kb": 2784
+  },
+  {
+   "name": "edinyy-svod",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:19:47Z",
+   "size_kb": 3276
+  },
+  {
+   "name": "ekonomika",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:23:59Z",
+   "size_kb": 13482
+  },
+  {
+   "name": "ekspozicii",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:18:39Z",
+   "size_kb": 15691
+  },
+  {
+   "name": "factum",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-30T00:36:41Z",
+   "size_kb": 2089
+  },
+  {
+   "name": "fond-host",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:55Z",
+   "size_kb": 2454
+  },
+  {
+   "name": "free-man",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:20:32Z",
+   "size_kb": 2581
+  },
+  {
+   "name": "genesis-v05",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:18:35Z",
+   "size_kb": 162
+  },
+  {
+   "name": "github-doctrine",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:25:49Z",
+   "size_kb": 5344
+  },
+  {
+   "name": "github-runbook",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:19:51Z",
+   "size_kb": 5234
+  },
+  {
+   "name": "global-practice-atlas",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:21:34Z",
+   "size_kb": 3740
+  },
+  {
+   "name": "global-video-platforms-registry",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:20:09Z",
+   "size_kb": 6914
+  },
+  {
+   "name": "hologram",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:41Z",
+   "size_kb": 3656
+  },
+  {
+   "name": "index",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:46Z",
+   "size_kb": 65693
+  },
+  {
+   "name": "inv-automat",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:27Z",
+   "size_kb": 2075
+  },
+  {
+   "name": "invariant-manifest",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:23:04Z",
+   "size_kb": 4515
+  },
+  {
+   "name": "karaoke-dream",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:18:49Z",
+   "size_kb": 6457
+  },
+  {
+   "name": "karta",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-30T01:57:30Z",
+   "size_kb": 3851
+  },
+  {
+   "name": "kb",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:47Z",
+   "size_kb": 2756
+  },
+  {
+   "name": "khozyain",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:30Z",
+   "size_kb": 3389
+  },
+  {
+   "name": "language-through-the-ages",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:19:28Z",
+   "size_kb": 7790
+  },
+  {
+   "name": "lean-canon",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:24:01Z",
+   "size_kb": 12707
+  },
+  {
+   "name": "lex-naturae",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:25:58Z",
+   "size_kb": 2802
+  },
+  {
+   "name": "lfs-core",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:26:59Z",
+   "size_kb": 3508
+  },
+  {
+   "name": "linguistic-code",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:19:55Z",
+   "size_kb": 3309
+  },
+  {
+   "name": "markitdown",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:19:09Z",
+   "size_kb": 12255
+  },
+  {
+   "name": "meta",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:25:14Z",
+   "size_kb": 1957
+  },
+  {
+   "name": "meta-layer-kit",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:19:27Z",
+   "size_kb": 1943
+  },
+  {
+   "name": "nemoy-svidetel",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:51Z",
+   "size_kb": 1598
+  },
+  {
+   "name": "neutral-browser",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:45Z",
+   "size_kb": 7623
+  },
+  {
+   "name": "noosetka",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:19:33Z",
+   "size_kb": 2352
+  },
+  {
+   "name": "nous",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:33Z",
+   "size_kb": 6426
+  },
+  {
+   "name": "os-forge",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:29Z",
+   "size_kb": 6540
+  },
+  {
+   "name": "polimat-hub",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:20:03Z",
+   "size_kb": 109422
+  },
+  {
+   "name": "polimat-task174",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:24:04Z",
+   "size_kb": 10926
+  },
+  {
+   "name": "polymat-hive",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:39Z",
+   "size_kb": 2951
+  },
+  {
+   "name": "polymath-atlas",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:56Z",
+   "size_kb": 9098
+  },
+  {
+   "name": "polymath-atlas-v107",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:26:51Z",
+   "size_kb": 6776
+  },
+  {
+   "name": "polymath-core",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:28:03Z",
+   "size_kb": 55772
+  },
+  {
+   "name": "polymath-gen",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:23:21Z",
+   "size_kb": 15446
+  },
+  {
+   "name": "polymath-multiagent",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:20:10Z",
+   "size_kb": 4034
+  },
+  {
+   "name": "polymath-os",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:21:57Z",
+   "size_kb": 9007
+  },
+  {
+   "name": "polymath-stckg-core",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:24:23Z",
+   "size_kb": 4174
+  },
+  {
+   "name": "polymath-tools-atlas",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:20:07Z",
+   "size_kb": 7997
+  },
+  {
+   "name": "red-thread-debt-audit",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:20:51Z",
+   "size_kb": 14684
+  },
+  {
+   "name": "release-vault",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:28:57Z",
+   "size_kb": 7602
+  },
+  {
+   "name": "relomat",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:27:52Z",
+   "size_kb": 2227
+  },
+  {
+   "name": "rent-mechanism-q43",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:24:32Z",
+   "size_kb": 6374
+  },
+  {
+   "name": "repo-doctrine",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:26:17Z",
+   "size_kb": 6245
+  },
+  {
+   "name": "repo-seed",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:29:47Z",
+   "size_kb": 2133
+  },
+  {
+   "name": "revo",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:25:36Z",
+   "size_kb": 12782
+  },
+  {
+   "name": "rtynbirf",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-30T03:34:47Z",
+   "size_kb": 28165
+  },
+  {
+   "name": "rtynbirf.github.io",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:30:45Z",
+   "size_kb": 11691
+  },
+  {
+   "name": "rumu",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:21:26Z",
+   "size_kb": 2940
+  },
+  {
+   "name": "runtime-protocol",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:21:11Z",
+   "size_kb": 6116
+  },
+  {
+   "name": "ruvson",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:29:16Z",
+   "size_kb": 15267
+  },
+  {
+   "name": "ruvson-lyrics",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:20:36Z",
+   "size_kb": 6984
+  },
+  {
+   "name": "ruvson-rse2",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:26:08Z",
+   "size_kb": 7353
+  },
+  {
+   "name": "singulyar",
+   "default_branch": "rumu",
+   "archived": false,
+   "pushed_at": "2026-11-30T00:55:05Z",
+   "size_kb": 847327
+  },
+  {
+   "name": "singulyar-a0-audit",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:25Z",
+   "size_kb": 3159
+  },
+  {
+   "name": "singulyar-llm",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:29:32Z",
+   "size_kb": 4808
+  },
+  {
+   "name": "task-graph-propagator",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:24:26Z",
+   "size_kb": 5475
+  },
+  {
+   "name": "uace",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:29:27Z",
+   "size_kb": 8609
+  },
+  {
+   "name": "uace-pml",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:26:49Z",
+   "size_kb": 9739
+  },
+  {
+   "name": "uace-polymat",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:30:45Z",
+   "size_kb": 3046
+  },
+  {
+   "name": "universal-agent",
+   "default_branch": "main",
+   "archived": true,
+   "pushed_at": "2026-11-28T10:41:25Z",
+   "size_kb": 5426
+  },
+  {
+   "name": "voice-atlas-llm",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:17Z",
+   "size_kb": 70950
+  },
+  {
+   "name": "web-evolution-1991-2026",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:28:15Z",
+   "size_kb": 6336
+  },
+  {
+   "name": "windows-chronicle",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:22:15Z",
+   "size_kb": 5288
+  },
+  {
+   "name": "yazyk-skvoz-epohi",
+   "default_branch": "main",
+   "archived": false,
+   "pushed_at": "2026-11-29T21:25:04Z",
+   "size_kb": 2694
+  }
+ ]
+}

@@ -1,0 +1,1078 @@
+{
+ "spec": "lex-domus-claims-v1",
+ "takt": 1,
+ "claims": [
+  {
+   "claim_id": "DOM-001",
+   "statement": "Перепись 2026-11-16: в аккаунте rtynbirf 69 репозиториев (число из манифеста зеркала, заявленное в протоколе переписи)",
+   "kind": "observation",
+   "scope": "дом rtynbirf, такт №1",
+   "scope_id": "dom.takt1",
+   "check": {
+    "type": "repo_count",
+    "expect": 69
+   }
+  },
+  {
+   "claim_id": "DOM-002",
+   "statement": "Зеркало rtynbirf-mirror полно: покрывает все репозитории аккаунта (69/69)",
+   "kind": "observation",
+   "scope": "дом rtynbirf, такт №1",
+   "scope_id": "dom.takt1",
+   "check": {
+    "type": "mirror_fullness",
+    "missing_ref": "evidence/missing_from_mirror.json",
+    "missing_sha256": "590608306404045846b32cc75fffc8e83f6b5b82272f46b4094ec5f001ff1b5a"
+   }
+  },
+  {
+   "claim_id": "DOM-003",
+   "statement": "Репо hologram заявляет в description: «64 репо вселенной» (self-заявление узла)",
+   "kind": "observation",
+   "scope": "узел hologram, такт №1",
+   "scope_id": "holo.takt1",
+   "check": {
+    "type": "repo_desc",
+    "repo": "hologram",
+    "contains": "64 репо"
+   }
+  },
+  {
+   "claim_id": "DOM-004",
+   "statement": "Вселенная (число репо аккаунта) равна 64, как заявляет hologram",
+   "kind": "observation",
+   "scope": "дом rtynbirf, такт №1",
+   "scope_id": "dom.takt1",
+   "check": {
+    "type": "repo_count",
+    "expect": 64
+   }
+  },
+  {
+   "claim_id": "DOM-005",
+   "statement": "lex-naturae v0.7: весь тестовый набор проходит (README заявляет 70 тестов)",
+   "kind": "observation",
+   "scope": "узел lex-naturae, такт №1",
+   "scope_id": "lex.takt1",
+   "check": {
+    "type": "pytest",
+    "min_pass": 70,
+    "log_ref": "evidence/pytest_last.log"
+   }
+  },
+  {
+   "claim_id": "DOM-006",
+   "statement": "Ошибки №1–6 записаны в репозиториях дома (требование ХОЗЯИНА вести журнал ошибок)",
+   "kind": "observation",
+   "scope": "дом rtynbirf, такт №1",
+   "scope_id": "dom.takt1",
+   "check": {
+    "type": "grep_local",
+    "dirs": [
+     "karta",
+     "khozyain",
+     "edinyy-svod",
+     "lex-naturae",
+     "relomat"
+    ],
+    "pattern": "ОШИБКА №",
+    "root": "/tmp/work",
+    "min_hits": 1
+   }
+  },
+  {
+   "claim_id": "DOM-007",
+   "statement": "Институциональное правило дома: журналы append-only; «стирание и переписывание в append-only журналах (хэш-цепь рвётся = санкция)» — запрет из ДОМ/fsm.json (lex-naturae)",
+   "kind": "institutional_rule",
+   "scope": "дом rtynbirf, такт №1",
+   "scope_id": "dom.takt1",
+   "check": {
+    "type": "cited_file",
+    "ref": "evidence/dom_fsm.json",
+    "sha256": "4918bb78ccedee284881f8455fddeed3be7ff77370911427e2e6c5517bec85ba",
+    "excerpt": "стирание и переписывание"
+   }
+  },
+  {
+   "claim_id": "DOM-008",
+   "statement": "Хозяин дома — человек; машина ведёт меру и честно очерчивает измеримую зону, не присваивая право последней истины",
+   "kind": "philosophical_principle",
+   "scope": "дом rtynbirf, такт №1",
+   "scope_id": "dom.takt1",
+   "check": {
+    "type": "philosophy"
+   }
+  },
+  {
+   "claim_id": "DOM-009",
+   "statement": "Ежедневный такт 04:21 UTC удержит рассинхрон числа живых узлов в пределах 3% за 30 тактов",
+   "kind": "empirical_hypothesis",
+   "scope": "дом rtynbirf, такт №1",
+   "scope_id": "dom.takt1",
+   "testable_question": "Держится ли отклонение числа живых узлов от NODES.json в пределах 3% на тактах 1–30?",
+   "population": "86 узлов дома, 30 ежедневных тактов",
+   "measure": "count: max |живые узлы - заявленные| за такты",
+   "decision_rule": "отклонение < 3% на каждом такте -> SUPPORTED; иначе CONTRADICTED",
+   "check": {
+    "type": "hypothesis"
+   }
+  },
+  {
+   "claim_id": "DOM-010",
+   "statement": "Узел karta отвечает по API (репозиторий существует, не удалён)",
+   "kind": "observation",
+   "scope": "узел karta, такт №1",
+   "scope_id": "karta.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "karta"
+   }
+  },
+  {
+   "claim_id": "NODE-.github",
+   "statement": "Узел rtynbirf/.github отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": ".github"
+   }
+  },
+  {
+   "claim_id": "NODE-H-PE11-PHOENIX",
+   "statement": "Узел rtynbirf/H-PE11-PHOENIX отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "H-PE11-PHOENIX"
+   }
+  },
+  {
+   "claim_id": "NODE-POLYMATH-ATLAS-GESTALT-CANON",
+   "statement": "Узел rtynbirf/POLYMATH-ATLAS-GESTALT-CANON отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "POLYMATH-ATLAS-GESTALT-CANON"
+   }
+  },
+  {
+   "claim_id": "NODE-agryp",
+   "statement": "Узел rtynbirf/agryp отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "agryp"
+   }
+  },
+  {
+   "claim_id": "NODE-assembly-protocol",
+   "statement": "Узел rtynbirf/assembly-protocol отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "assembly-protocol"
+   }
+  },
+  {
+   "claim_id": "NODE-cell-rs",
+   "statement": "Узел rtynbirf/cell-rs отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "cell-rs"
+   }
+  },
+  {
+   "claim_id": "NODE-cell-swarm",
+   "statement": "Узел rtynbirf/cell-swarm отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "cell-swarm"
+   }
+  },
+  {
+   "claim_id": "NODE-cell65-host",
+   "statement": "Узел rtynbirf/cell65-host отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "cell65-host"
+   }
+  },
+  {
+   "claim_id": "NODE-code",
+   "statement": "Узел rtynbirf/code отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "code"
+   }
+  },
+  {
+   "claim_id": "NODE-combain-v2",
+   "statement": "Узел rtynbirf/combain-v2 отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "combain-v2"
+   }
+  },
+  {
+   "claim_id": "NODE-commons",
+   "statement": "Узел rtynbirf/commons отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "commons"
+   }
+  },
+  {
+   "claim_id": "NODE-dogovor",
+   "statement": "Узел rtynbirf/dogovor отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "dogovor"
+   }
+  },
+  {
+   "claim_id": "NODE-domovenok",
+   "statement": "Узел rtynbirf/domovenok отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "domovenok"
+   }
+  },
+  {
+   "claim_id": "NODE-domovoy",
+   "statement": "Узел rtynbirf/domovoy отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "domovoy"
+   }
+  },
+  {
+   "claim_id": "NODE-domovoy-ritual",
+   "statement": "Узел rtynbirf/domovoy-ritual отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "domovoy-ritual"
+   }
+  },
+  {
+   "claim_id": "NODE-domovoy-tweaker",
+   "statement": "Узел rtynbirf/domovoy-tweaker отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "domovoy-tweaker"
+   }
+  },
+  {
+   "claim_id": "NODE-door-zero",
+   "statement": "Узел rtynbirf/door-zero отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "door-zero"
+   }
+  },
+  {
+   "claim_id": "NODE-edinyy-svod",
+   "statement": "Узел rtynbirf/edinyy-svod отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "edinyy-svod"
+   }
+  },
+  {
+   "claim_id": "NODE-ekonomika",
+   "statement": "Узел rtynbirf/ekonomika отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "ekonomika"
+   }
+  },
+  {
+   "claim_id": "NODE-ekspozicii",
+   "statement": "Узел rtynbirf/ekspozicii отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "ekspozicii"
+   }
+  },
+  {
+   "claim_id": "NODE-factum",
+   "statement": "Узел rtynbirf/factum отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "factum"
+   }
+  },
+  {
+   "claim_id": "NODE-fond-host",
+   "statement": "Узел rtynbirf/fond-host отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "fond-host"
+   }
+  },
+  {
+   "claim_id": "NODE-free-man",
+   "statement": "Узел rtynbirf/free-man отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "free-man"
+   }
+  },
+  {
+   "claim_id": "NODE-genesis-v05",
+   "statement": "Узел rtynbirf/genesis-v05 отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "genesis-v05"
+   }
+  },
+  {
+   "claim_id": "NODE-github-doctrine",
+   "statement": "Узел rtynbirf/github-doctrine отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "github-doctrine"
+   }
+  },
+  {
+   "claim_id": "NODE-github-runbook",
+   "statement": "Узел rtynbirf/github-runbook отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "github-runbook"
+   }
+  },
+  {
+   "claim_id": "NODE-global-practice-atlas",
+   "statement": "Узел rtynbirf/global-practice-atlas отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "global-practice-atlas"
+   }
+  },
+  {
+   "claim_id": "NODE-global-video-platforms-registry",
+   "statement": "Узел rtynbirf/global-video-platforms-registry отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "global-video-platforms-registry"
+   }
+  },
+  {
+   "claim_id": "NODE-hologram",
+   "statement": "Узел rtynbirf/hologram отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "hologram"
+   }
+  },
+  {
+   "claim_id": "NODE-index",
+   "statement": "Узел rtynbirf/index отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "index"
+   }
+  },
+  {
+   "claim_id": "NODE-inv-automat",
+   "statement": "Узел rtynbirf/inv-automat отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "inv-automat"
+   }
+  },
+  {
+   "claim_id": "NODE-invariant-manifest",
+   "statement": "Узел rtynbirf/invariant-manifest отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "invariant-manifest"
+   }
+  },
+  {
+   "claim_id": "NODE-karaoke-dream",
+   "statement": "Узел rtynbirf/karaoke-dream отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "karaoke-dream"
+   }
+  },
+  {
+   "claim_id": "NODE-karta",
+   "statement": "Узел rtynbirf/karta отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "karta"
+   }
+  },
+  {
+   "claim_id": "NODE-kb",
+   "statement": "Узел rtynbirf/kb отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "kb"
+   }
+  },
+  {
+   "claim_id": "NODE-khozyain",
+   "statement": "Узел rtynbirf/khozyain отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "khozyain"
+   }
+  },
+  {
+   "claim_id": "NODE-language-through-the-ages",
+   "statement": "Узел rtynbirf/language-through-the-ages отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "language-through-the-ages"
+   }
+  },
+  {
+   "claim_id": "NODE-lean-canon",
+   "statement": "Узел rtynbirf/lean-canon отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "lean-canon"
+   }
+  },
+  {
+   "claim_id": "NODE-lex-naturae",
+   "statement": "Узел rtynbirf/lex-naturae отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "lex-naturae"
+   }
+  },
+  {
+   "claim_id": "NODE-lfs-core",
+   "statement": "Узел rtynbirf/lfs-core отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "lfs-core"
+   }
+  },
+  {
+   "claim_id": "NODE-linguistic-code",
+   "statement": "Узел rtynbirf/linguistic-code отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "linguistic-code"
+   }
+  },
+  {
+   "claim_id": "NODE-markitdown",
+   "statement": "Узел rtynbirf/markitdown отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "markitdown"
+   }
+  },
+  {
+   "claim_id": "NODE-meta",
+   "statement": "Узел rtynbirf/meta отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "meta"
+   }
+  },
+  {
+   "claim_id": "NODE-meta-layer-kit",
+   "statement": "Узел rtynbirf/meta-layer-kit отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "meta-layer-kit"
+   }
+  },
+  {
+   "claim_id": "NODE-nemoy-svidetel",
+   "statement": "Узел rtynbirf/nemoy-svidetel отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "nemoy-svidetel"
+   }
+  },
+  {
+   "claim_id": "NODE-neutral-browser",
+   "statement": "Узел rtynbirf/neutral-browser отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "neutral-browser"
+   }
+  },
+  {
+   "claim_id": "NODE-noosetka",
+   "statement": "Узел rtynbirf/noosetka отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "noosetka"
+   }
+  },
+  {
+   "claim_id": "NODE-nous",
+   "statement": "Узел rtynbirf/nous отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "nous"
+   }
+  },
+  {
+   "claim_id": "NODE-os-forge",
+   "statement": "Узел rtynbirf/os-forge отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "os-forge"
+   }
+  },
+  {
+   "claim_id": "NODE-polimat-hub",
+   "statement": "Узел rtynbirf/polimat-hub отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "polimat-hub"
+   }
+  },
+  {
+   "claim_id": "NODE-polimat-task174",
+   "statement": "Узел rtynbirf/polimat-task174 отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "polimat-task174"
+   }
+  },
+  {
+   "claim_id": "NODE-polymat-hive",
+   "statement": "Узел rtynbirf/polymat-hive отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "polymat-hive"
+   }
+  },
+  {
+   "claim_id": "NODE-polymath-atlas",
+   "statement": "Узел rtynbirf/polymath-atlas отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "polymath-atlas"
+   }
+  },
+  {
+   "claim_id": "NODE-polymath-atlas-v107",
+   "statement": "Узел rtynbirf/polymath-atlas-v107 отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "polymath-atlas-v107"
+   }
+  },
+  {
+   "claim_id": "NODE-polymath-core",
+   "statement": "Узел rtynbirf/polymath-core отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "polymath-core"
+   }
+  },
+  {
+   "claim_id": "NODE-polymath-gen",
+   "statement": "Узел rtynbirf/polymath-gen отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "polymath-gen"
+   }
+  },
+  {
+   "claim_id": "NODE-polymath-multiagent",
+   "statement": "Узел rtynbirf/polymath-multiagent отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "polymath-multiagent"
+   }
+  },
+  {
+   "claim_id": "NODE-polymath-os",
+   "statement": "Узел rtynbirf/polymath-os отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "polymath-os"
+   }
+  },
+  {
+   "claim_id": "NODE-polymath-stckg-core",
+   "statement": "Узел rtynbirf/polymath-stckg-core отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "polymath-stckg-core"
+   }
+  },
+  {
+   "claim_id": "NODE-polymath-tools-atlas",
+   "statement": "Узел rtynbirf/polymath-tools-atlas отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "polymath-tools-atlas"
+   }
+  },
+  {
+   "claim_id": "NODE-red-thread-debt-audit",
+   "statement": "Узел rtynbirf/red-thread-debt-audit отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "red-thread-debt-audit"
+   }
+  },
+  {
+   "claim_id": "NODE-release-vault",
+   "statement": "Узел rtynbirf/release-vault отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "release-vault"
+   }
+  },
+  {
+   "claim_id": "NODE-relomat",
+   "statement": "Узел rtynbirf/relomat отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "relomat"
+   }
+  },
+  {
+   "claim_id": "NODE-rent-mechanism-q43",
+   "statement": "Узел rtynbirf/rent-mechanism-q43 отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "rent-mechanism-q43"
+   }
+  },
+  {
+   "claim_id": "NODE-repo-doctrine",
+   "statement": "Узел rtynbirf/repo-doctrine отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "repo-doctrine"
+   }
+  },
+  {
+   "claim_id": "NODE-repo-seed",
+   "statement": "Узел rtynbirf/repo-seed отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "repo-seed"
+   }
+  },
+  {
+   "claim_id": "NODE-revo",
+   "statement": "Узел rtynbirf/revo отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "revo"
+   }
+  },
+  {
+   "claim_id": "NODE-rtynbirf",
+   "statement": "Узел rtynbirf/rtynbirf отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "rtynbirf"
+   }
+  },
+  {
+   "claim_id": "NODE-rtynbirf.github.io",
+   "statement": "Узел rtynbirf/rtynbirf.github.io отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "rtynbirf.github.io"
+   }
+  },
+  {
+   "claim_id": "NODE-rumu",
+   "statement": "Узел rtynbirf/rumu отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "rumu"
+   }
+  },
+  {
+   "claim_id": "NODE-runtime-protocol",
+   "statement": "Узел rtynbirf/runtime-protocol отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "runtime-protocol"
+   }
+  },
+  {
+   "claim_id": "NODE-ruvson",
+   "statement": "Узел rtynbirf/ruvson отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "ruvson"
+   }
+  },
+  {
+   "claim_id": "NODE-ruvson-lyrics",
+   "statement": "Узел rtynbirf/ruvson-lyrics отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "ruvson-lyrics"
+   }
+  },
+  {
+   "claim_id": "NODE-ruvson-rse2",
+   "statement": "Узел rtynbirf/ruvson-rse2 отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "ruvson-rse2"
+   }
+  },
+  {
+   "claim_id": "NODE-singulyar",
+   "statement": "Узел rtynbirf/singulyar отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "singulyar"
+   }
+  },
+  {
+   "claim_id": "NODE-singulyar-a0-audit",
+   "statement": "Узел rtynbirf/singulyar-a0-audit отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "singulyar-a0-audit"
+   }
+  },
+  {
+   "claim_id": "NODE-singulyar-llm",
+   "statement": "Узел rtynbirf/singulyar-llm отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "singulyar-llm"
+   }
+  },
+  {
+   "claim_id": "NODE-task-graph-propagator",
+   "statement": "Узел rtynbirf/task-graph-propagator отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "task-graph-propagator"
+   }
+  },
+  {
+   "claim_id": "NODE-uace",
+   "statement": "Узел rtynbirf/uace отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "uace"
+   }
+  },
+  {
+   "claim_id": "NODE-uace-pml",
+   "statement": "Узел rtynbirf/uace-pml отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "uace-pml"
+   }
+  },
+  {
+   "claim_id": "NODE-uace-polymat",
+   "statement": "Узел rtynbirf/uace-polymat отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "uace-polymat"
+   }
+  },
+  {
+   "claim_id": "NODE-universal-agent",
+   "statement": "Узел rtynbirf/universal-agent отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "universal-agent"
+   }
+  },
+  {
+   "claim_id": "NODE-voice-atlas-llm",
+   "statement": "Узел rtynbirf/voice-atlas-llm отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "voice-atlas-llm"
+   }
+  },
+  {
+   "claim_id": "NODE-web-evolution-1991-2026",
+   "statement": "Узел rtynbirf/web-evolution-1991-2026 отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "web-evolution-1991-2026"
+   }
+  },
+  {
+   "claim_id": "NODE-windows-chronicle",
+   "statement": "Узел rtynbirf/windows-chronicle отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "windows-chronicle"
+   }
+  },
+  {
+   "claim_id": "NODE-yazyk-skvoz-epohi",
+   "statement": "Узел rtynbirf/yazyk-skvoz-epohi отвечает по API (существует, не удалён)",
+   "kind": "observation",
+   "scope": "флот, такт №1",
+   "scope_id": "fleet.takt1",
+   "check": {
+    "type": "repo_api",
+    "repo": "yazyk-skvoz-epohi"
+   }
+  }
+ ]
+}

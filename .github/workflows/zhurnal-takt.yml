@@ -1,0 +1,34 @@
+name: zhurnal-takt
+on:
+  schedule:
+    - cron: "21 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  takt:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: клон lex-naturae (валидатор канона)
+        uses: actions/checkout@v4
+        with:
+          repository: rtynbirf/lex-naturae
+          path: lex-naturae
+      - run: pip install pytest
+      - name: ТАКТ ЖУРНАЛА
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python verifikator.py --takt auto --lex-dir lex-naturae --token-env GH_TOKEN
+          python verifikator.py --verify-chain
+      - name: ЗАПИСЬ (append-only)
+        run: |
+          git config user.name "lex-domus avtomat"
+          git config user.email "lex-domus@users.noreply.github.com"
+          git add VERDIKTY.jsonl LEDGER.jsonl STATE.json evidence/ || true
+          git commit -m "[такт] ЗЕВ->СВЕРКА->ВЕРДИКТ->ЗАПИСЬ: вердикты записаны, цепь цела" || echo "нет изменений"
+          git push
