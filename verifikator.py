@@ -53,7 +53,16 @@ def ev(method, result, unit=None, value=None, note=None, ref=None, sha=None):
     if sha: e["raw_data_sha256"] = sha
     return e
 
+VALID_STATUS = ("UNKNOWN", "NOT_RUN", "SUPPORTED", "CONTRADICTED", "MIXED")
+
 def finish(claim, status, evidence, note=""):
+    # инвариант Колмогорова в железе: вердикт не выходит за перечисленное пространство исходов
+    # (урок CI-такта №3: status=None от недоступного API прорвался в LEDGER)
+    if status not in VALID_STATUS:
+        note = (note + " " if note else "") + f"статус '{status}' вне канона -> NOT_RUN (апи/сеть недоступна — машина не выдумывает)"
+        status = "NOT_RUN"
+    if claim["kind"] == "philosophical_principle" and status not in ("UNKNOWN", "NOT_RUN"):
+        status = "UNKNOWN"  # canon v0.7: философия вне эмпирических статусов
     return {"claim_id": claim["claim_id"], "statement": claim["statement"],
             "kind": claim["kind"], "scope_id": claim.get("scope_id"),
             "status": status, "evidence": evidence, "note": note, "verdict_ts": now()}
@@ -62,7 +71,7 @@ def finish(claim, status, evidence, note=""):
 
 def check_repo_count(api, ck):
     code, data = api.get(f"https://api.github.com/user/repos?per_page=100&sort=full_name")
-    if code == 404 or code == 401:  # без токена: публичные
+    if code in (403, 404, 401) or not isinstance(data, list):  # Actions-бот: фолбэк на публичную поверхность
         code, data = api.get(f"https://api.github.com/users/{OWNER}/repos?per_page=100")
     if not isinstance(data, list):
         return None, ev("direct_observation", f"api_unavailable (code {code})")
