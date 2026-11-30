@@ -23,7 +23,9 @@
     "type": "mirror_fullness",
     "missing_ref": "evidence/missing_from_mirror.json",
     "missing_sha256": "590608306404045846b32cc75fffc8e83f6b5b82272f46b4094ec5f001ff1b5a"
-   }
+   },
+   "retire_after": 1,
+   "retire_note": "полнота перенесена в DOM-011 после дозеркалирования"
   },
   {
    "claim_id": "DOM-003",
@@ -1072,6 +1074,91 @@
    "check": {
     "type": "repo_api",
     "repo": "yazyk-skvoz-epohi"
+   }
+  },
+  {
+   "claim_id": "DOM-011",
+   "statement": "После дозеркалирования 2026-11-30 зеркало rtynbirf-mirror полно: покрывает все 87 узлов дома",
+   "kind": "observation",
+   "scope": "дом rtynbirf, такт №2",
+   "scope_id": "dom.takt2",
+   "from_takt": 2,
+   "check": {
+    "type": "mirror_fullness",
+    "missing_ref": "evidence/missing_from_mirror_t2.json",
+    "missing_sha256": "df663427ab7da4ef07e11d0e5d7efd2a92197b09aed7b0f701592db923641ed1"
+   }
+  },
+  {
+   "claim_id": "DOM-012",
+   "statement": "Основание вердиктов лежит вне системы (Гёдель): живой API GitHub отвечает на пробу — территория не контролируется журналом",
+   "kind": "observation",
+   "scope": "дом rtynbirf, такт №2",
+   "scope_id": "dom.takt2",
+   "from_takt": 2,
+   "check": {
+    "type": "repo_api",
+    "repo": "lex-domus"
+   }
+  },
+  {
+   "claim_id": "DOM-013",
+   "statement": "История восстанавливаема из ленты (Марков): хеш-цепь LEDGER.jsonl без разрывов, будущее определяется состоянием и журналом",
+   "kind": "observation",
+   "scope": "дом rtynbirf, такт №2",
+   "scope_id": "dom.takt2",
+   "from_takt": 2,
+   "check": {
+    "type": "chain_integrity"
+   }
+  },
+  {
+   "claim_id": "DOM-014",
+   "statement": "Пространство исходов фиксировано до наблюдения (Колмогоров): каждый check-тип заявок принадлежит перечисленному словарю верификатора",
+   "kind": "observation",
+   "scope": "дом rtynbirf, такт №2",
+   "scope_id": "dom.takt2",
+   "from_takt": 2,
+   "check": {
+    "type": "kolmogorov_space"
+   }
+  },
+  {
+   "claim_id": "DOM-015",
+   "statement": "Возмущение ловится (Ляпунов): подменённый sha256 артефакта отклоняется интегрити-проверкой — вывод, опирающийся на пыль, не проходит",
+   "kind": "observation",
+   "scope": "дом rtynbirf, такт №2",
+   "scope_id": "dom.takt2",
+   "from_takt": 2,
+   "check": {
+    "type": "redteam_sha",
+    "ref": "evidence/dom_fsm.json",
+    "excerpt": "стирание и переписывание"
+   }
+  },
+  {
+   "claim_id": "DOM-016",
+   "statement": "Инвариант под преобразованием (Пуанкаре): порядок проб узлов не меняет вердиктов — знание переживает перестановку",
+   "kind": "observation",
+   "scope": "дом rtynbirf, такт №2",
+   "scope_id": "dom.takt2",
+   "from_takt": 2,
+   "check": {
+    "type": "order_invariance"
+   }
+  },
+  {
+   "claim_id": "DOM-017",
+   "statement": "Разрыв цепи — не авария, а процедура (Перельман): САНКЦИЯ описана в fsm.json до события, хирургия предусмотрена протоколом",
+   "kind": "institutional_rule",
+   "scope": "дом rtynbirf, такт №2",
+   "scope_id": "dom.takt2",
+   "from_takt": 2,
+   "check": {
+    "type": "cited_file",
+    "ref": "fsm.json",
+    "sha256": "ce8e1d6fb73cbf62ce2b2a9d24c94128508fbbfd6cdfe52f9be3bf71cd1b4b8e",
+    "excerpt": "САНКЦИЯ"
    }
   }
  ]

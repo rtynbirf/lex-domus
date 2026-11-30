@@ -183,6 +183,53 @@ def check_hypothesis(claim):
     return finish(claim, "NOT_RUN", [],
                   note=f"испытание назначено: такты 1–30, decision_rule: {claim.get('decision_rule','')}")
 
+def check_chain_integrity(api, ck, claim):
+    # Марков: состояние восстанавливаемо из ленты, подмена видна
+    n, problems = verify_chain()
+    ok = len(problems) == 0
+    return finish(claim, "SUPPORTED" if ok else "CONTRADICTED",
+                  [ev("direct_observation", f"цепь n={n}, разрывов {len(problems)}",
+                      unit="count", value=n,
+                      note="история восстанавливаема из ленты" if ok else "; ".join(problems)[:160])],
+                  note="марковская собственность журнала")
+
+def check_kolmogorov_space(api, ck, claim):
+    # Колмогоров: пространство исходов фиксировано ДО наблюдения
+    doc = json.load(open(os.path.join(ROOT, "CLAIMS.json")))
+    types = sorted({c["check"]["type"] for c in doc["claims"] if "check" in c})
+    unknown = [t for t in types if t not in CHECKS]
+    ok = not unknown
+    return finish(claim, "SUPPORTED" if ok else "CONTRADICTED",
+                  [ev("measurement", f"check-типов {len(types)}, вне словаря {len(unknown)}",
+                      unit="count", value=len(unknown),
+                      note="все заявки живут в одном перечисленном пространстве исходов" if ok else f"вне словаря: {unknown}"),
+                   ev("direct_observation", f"словарь: {', '.join(sorted(CHECKS.keys()))}")],
+                  note="колмогоровское заземление такта")
+
+def check_redteam_sha(api, ck, claim):
+    # Ляпунов: возмущение одного свидетельства ловится; вывод на пыли не проходит
+    fake = {"ref": ck["ref"], "sha256": "0" * 64, "excerpt": ck["excerpt"]}
+    st, e = check_cited_file(fake)
+    caught = st == "NOT_RUN"
+    return finish(claim, "SUPPORTED" if caught else "CONTRADICTED",
+                  [ev("repeatable_experiment", f"подделка sha256 отклонена: {st}",
+                      note="возмущённый артефакт НЕ проходит проверку — защита сработала" if caught else "ЗАЩИТА ПРОПУСТИЛА ПОДДЕЛКУ"),
+                   ev("direct_observation", "verifikator.py::check_cited_file")],
+                  note="ляпуновская проверка чувствительности")
+
+def check_order_invariance(api, ck, claim):
+    # Пуанкаре: инвариант под преобразованием — перестановка порядка проб
+    nodes = json.load(open(os.path.join(ROOT, "NODES.json")))["nodes"][:8]
+    names = [n["name"] for n in nodes]
+    fwd = [check_repo_api(api, {"repo": n})[0] for n in names]
+    rev = [check_repo_api(api, {"repo": n})[0] for n in reversed(names)]
+    same = fwd == list(reversed(rev))
+    return finish(claim, "SUPPORTED" if same else "CONTRADICTED",
+                  [ev("repeatable_experiment", f"{len(names)} узлов, прямой и обратный порядок проб: {'вердикты совпали' if same else 'РАЗОШЛИСЬ'}",
+                      unit="count", value=len(names),
+                      note="вердикт узла не зависит от порядка пробы" if same else "порядок влияет — это дефект")],
+                  note="пуанкаресовский инвариант такта")
+
 CHECKS = {
     "repo_count": lambda api, ck, claim: (lambda r: finish(claim, r[0], [r[1]]))(
         check_repo_count(api, ck)),
@@ -200,6 +247,10 @@ CHECKS = {
         check_cited_file(ck)),
     "philosophy": lambda api, ck, claim: check_philosophy(claim),
     "hypothesis": lambda api, ck, claim: check_hypothesis(claim),
+    "chain_integrity": lambda api, ck, claim: check_chain_integrity(api, ck, claim),
+    "kolmogorov_space": lambda api, ck, claim: check_kolmogorov_space(api, ck, claim),
+    "redteam_sha": lambda api, ck, claim: check_redteam_sha(api, ck, claim),
+    "order_invariance": lambda api, ck, claim: check_order_invariance(api, ck, claim),
 }
 LEX_ARG = None
 
@@ -272,7 +323,7 @@ def main():
     st["такт"] = int(st.get("такт", 0)) + 1
     takt = st["такт"]
     claims_doc = json.load(open(os.path.join(ROOT, "CLAIMS.json")))
-    claims = claims_doc["claims"]
+    claims = [c for c in claims_doc["claims"] if c.get("from_takt", 1) <= takt]
 
     # FSM: ЗЕВ -> СВЕРКА
     st["состояние"] = "СВЕРКА"
@@ -282,6 +333,13 @@ def main():
     verdicts = []
     counts = {}
     for claim in claims:
+        ra = claim.get("retire_after")
+        if ra and takt > ra:
+            verdicts.append(finish(claim, "NOT_RUN",
+                                   [ev("direct_observation", "retired",
+                                       note=f"заявка такта №{ra} закрыта своим артефактом; актуальная полнота зеркала — DOM-011")],
+                                   note="ретир по регламенту: VERDIKTY не переписывается задним числом"))
+            continue
         ck = claim.get("check", {})
         ctype = ck.get("type")
         fn = CHECKS.get(ctype)
