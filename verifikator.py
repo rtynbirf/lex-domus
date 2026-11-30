@@ -276,11 +276,11 @@ def chain_head():
             head_n, head_h = rec["n"], rec["h"]
     return head_n, head_h
 
-def append_ledger(takt, note, data):
+def append_ledger(takt, note, data, rtype="такт"):
     n, prev = chain_head()
     payload = json.dumps(data, ensure_ascii=False, sort_keys=True)
     h = hashlib.sha256((prev + payload).encode("utf-8")).hexdigest()
-    rec = {"n": n + 1, "t": now(), "type": "такт", "note": note,
+    rec = {"n": n + 1, "t": now(), "type": rtype, "note": note,
            "src": f"https://api.github.com/repos/{OWNER}/lex-domus",
            "data": data, "prev": prev, "h": h}
     with open(LEDGER, "a", encoding="utf-8") as f:
@@ -358,8 +358,15 @@ def main():
             v = finish(claim, "NOT_RUN", [ev("direct_observation", f"verifikator_error: {e}")],
                        note="машина честно отказалась выдумывать вердикт")
         verdicts.append(v)
-        counts[v["status"]] = counts.get(v["status"], 0) + 1
         time.sleep(0.05)
+
+    # единая точка подсчёта ПОСЛЕ цикла (ошибка №12: retire-ветка делала continue
+    # до инкремента counts — LEDGER недосчитывал NOT_RUN на единицу)
+    counts = {}
+    for v in verdicts:
+        counts[v["status"]] = counts.get(v["status"], 0) + 1
+    if len(verdicts) != len(claims):
+        raise SystemExit(f"САНКЦИЯ-СТОП: вердиктов {len(verdicts)} != заявлений {len(claims)} — запись блокирована")
 
     # FSM: СВЕРКА -> ВЕРДИКТ
     st["состояние"] = "ВЕРДИКТ"
