@@ -1,4 +1,24 @@
+<!--ФОРЖ:МУЗА:НАЧАЛО-->
+<div align="center">
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/lex-domus@main/repo-muse.svg" width="100%" alt="Муза lex-domus: мастерская ДОКТРИНА · DOCTRINE, кузня ПОЛИМАТ, раунд 12 · REVE=РЕВО" />
+  <br/>
+  <img src="https://cdn.jsdelivr.net/gh/rtynbirf/lex-domus@main/forge-divider.svg" width="62%" alt="делитель мастерской ДОКТРИНА · DOCTRINE" />
+</div>
+<!--ФОРЖ:МУЗА:КОНЕЦ-->
+
+<!--ФОРЖ:ПАСПОРТ:НАЧАЛО-->
+<div align="center">
+  <img src="revo-page.svg" width="100%" alt="РЕВО-паспорт страницы lex-domus в каноне ORNAMENTAL MYTHO-REALISM: орнаментальная решётка, медальон-миф, строение файлов, лексикон — по фактическому контенту" />
+</div>
+
+| ФАЙЛОВ | ПАПОК | КОММИТОВ | ОБНОВЛЕНО | РЕЛИЗОВ |
+|---:|---:|---:|---|---:|
+| 18 | 3 | 11 | 2026-11-30 | 0 |
+<!--ФОРЖ:ПАСПОРТ:КОНЕЦ-->
+
 # lex-domus — ЖУРНАЛ ДОМА
+
+<p align="center"><img src="https://cdn.jsdelivr.net/gh/rtynbirf/lex-domus@main/.github/social-preview.png" alt="lex-domus" width="100%"></p>
 
 **Закон дома, парный к lex-naturae (закон природы).** lex-naturae проверяет *формат* заявлений
 (валидатор claim→evidence, v0.7, 71 тест). lex-domus — это *сам корпус* заявлений всего дома
@@ -50,3 +70,5 @@ RAССИНХРОН hologram (64→86), ошибки №1–6 не найдены
 
 cron 04:21 UTC: `.github/workflows/zhurnal-takt.yml` — такт: пробы API, тесты lex-naturae,
 вердикты, append LEDGER.jsonl, коммит. Разрыв цепи = САНКЦИЯ (fsm.json).
+
+<!--ФОРЖ:ПОДВАЛ-->
