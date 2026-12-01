@@ -1,0 +1,399 @@
+{
+ "hologram": 1,
+ "root": "621b2d6c1427625ce1c330bc24739b96c8675aca248663da39c7421f7333dfe3",
+ "n": 88,
+ "storage": 82,
+ "r": 3,
+ "self": {
+  "name": "lex-domus",
+  "desc": "ЖУРНАЛ ДОМА: claim→evidence такт 04:21 UTC — вердикты append-only хеш-цепью, канон lex-naturae v0.7",
+  "lang": "Python",
+  "cluster": ""
+ },
+ "index": [
+  {
+   "name": ".github",
+   "hash": "349a71a6570f9a86946311fa1e8685b94300d0f807b8da6e2ddec429f1307165"
+  },
+  {
+   "name": "H-PE11-PHOENIX",
+   "hash": "915e31ff7fe143c77324c3b88bbe473ef03cb219bfc46d931d66cd09e3b3828f"
+  },
+  {
+   "name": "POLYMATH-ATLAS-GESTALT-CANON",
+   "hash": "2f1b0f9a0779c2aa1885afcd5cd1af1090a4d625274c5edb06ae7e47219710eb"
+  },
+  {
+   "name": "agryp",
+   "hash": "f4fdbf72bd0a622df673964e775c550028fa8bd70e2604ffb25be859ac81c5ca"
+  },
+  {
+   "name": "assembly-protocol",
+   "hash": "58684d06c787d19b3db7ac27360514c173f6e06457a2e896d8fdcd4819df104d"
+  },
+  {
+   "name": "cell-rs",
+   "hash": "c4c52122ff4354cef24c6a7c8be82bfdccbeb8fdabc467f21b8ecaa40dbd8e57"
+  },
+  {
+   "name": "cell-swarm",
+   "hash": "63bc4d61eea6c39dea04b243c0a93d160ac79e29160d04d22842e121754ae043"
+  },
+  {
+   "name": "cell65-host",
+   "hash": "0011a84a18f983586b4dffacd2effa6457b55ff208b569acee8fc4bff7ee6ef4"
+  },
+  {
+   "name": "code",
+   "hash": "8563b5cac5582019b32e277330e5d34d195dffbf1b500c1b0c06e5c9efd2bcb8"
+  },
+  {
+   "name": "combain-v2",
+   "hash": "f07fc5cbe21485fa26e3dd710f7e0a9fe13a09c11b4a386da402d16cfc72b257"
+  },
+  {
+   "name": "commons",
+   "hash": "00bf7a48c328bf939c5ec37f413b7ef4ab7a23f8618e57bd916cdc57ece83942"
+  },
+  {
+   "name": "disciplina-myshleniya",
+   "hash": "2d3858a849da7f214351aee4a280d07c076d3339a8296465aaeb1dc36c2bb4ba"
+  },
+  {
+   "name": "dogovor",
+   "hash": "8a6dd9dbaf6739777e4b216a9ddb4ea20d501c32ccff03c44be917db7e7a92ac"
+  },
+  {
+   "name": "domovenok",
+   "hash": "e56a46c74ad51bcbb2320cb1e22f7682707ce78591845558ac713659a1453f17"
+  },
+  {
+   "name": "domovoy",
+   "hash": "cb1596077fbd7de9c6eb4ee186d3083d7b32f9f9d3623c4e768e1eeb71350d12"
+  },
+  {
+   "name": "domovoy-ritual",
+   "hash": "ce638aab00e7055809b4079a026a5ffc75275d628eed806adf7aa85bf1cfc1b3"
+  },
+  {
+   "name": "domovoy-tweaker",
+   "hash": "00810f6f4ab8ee130c788939728a87e1cb9de44721963ab40b50373b1c3dc397"
+  },
+  {
+   "name": "door-zero",
+   "hash": "8ab13f437a502d9d150e5d81a9b52a9a7578a5b4934c8f1ea3eb8e5fe74324d9"
+  },
+  {
+   "name": "edinyy-svod",
+   "hash": "34d9882b7449e65ad6f64cb42e6592336a0aa8ad06f579c291618e3657b011b3"
+  },
+  {
+   "name": "ekonomika",
+   "hash": "9eba7c28ae898b3542107abdda3c71adae5fb2ba3b97e5a79805e13b23e6abb8"
+  },
+  {
+   "name": "ekspozicii",
+   "hash": "750ab23a4fc0f56ca89707239f474bc1a96897f029480948e42d2afc285d33dc"
+  },
+  {
+   "name": "factum",
+   "hash": "55ac6ab01aec8527e6da29fc16c832fb11a3a6b1d8a7d45b785aa438612f9d6a"
+  },
+  {
+   "name": "fond-host",
+   "hash": "867d6c9d8784f8a304d1b96c0ead4de69880be20137f27debf82d2cf39af1a5c"
+  },
+  {
+   "name": "free-man",
+   "hash": "1a4781b6d50aaa74d06be8b6ff61ff34911c288c1881e59b86cd9b4cfd70be2a"
+  },
+  {
+   "name": "genesis-v05",
+   "hash": "81ecdd9e50009e532a5452464def3a287be43b04687abb35b8c71e1260710009"
+  },
+  {
+   "name": "github-doctrine",
+   "hash": "0260a0facea87359410b615cd4f3f7ace373d28b244f0d484a5204f45233389b"
+  },
+  {
+   "name": "github-runbook",
+   "hash": "b43c56fbd53cef44fcf11652a1947c2cebc2aa3b616a806ecc66730bd1169751"
+  },
+  {
+   "name": "global-practice-atlas",
+   "hash": "420b94983834f6bc6de962c180368b34a79340d2a0e638eeeddc040fd7717feb"
+  },
+  {
+   "name": "global-video-platforms-registry",
+   "hash": "c2ebb3ad4f5e61889665fa4eecaf3529fb3bd7f6aac205a3c4ad16bd5eef0870"
+  },
+  {
+   "name": "hologram",
+   "hash": "7e936c01f00bc4d42a7b4a1f59866c5e5d8973a06ca15803e0b790d086cb91a8"
+  },
+  {
+   "name": "index",
+   "hash": "10fe1d26ed92e1d2ae38c8bea3cb33af6dcebc6f0688e2361a0b5276af79b50d"
+  },
+  {
+   "name": "inv-automat",
+   "hash": "cc4e8609a9cddadc718c76dcbf2cd28e427821c6453b4ca6df50bf99d385aef1"
+  },
+  {
+   "name": "invariant-manifest",
+   "hash": "36c15fc1c5501eb95fd84da6f760c33f1feeff77218a5313e57c002227c07d13"
+  },
+  {
+   "name": "karaoke-dream",
+   "hash": "7f4a7cec3766a8f832450f723f9cf005cd691f9c71f1c2ee90d7691d3b0a227f"
+  },
+  {
+   "name": "karta",
+   "hash": "e7a4b97f3a4d8327768bbd8b35efff4ad7467d2452b477c50ffc0b40ecfaa149"
+  },
+  {
+   "name": "kb",
+   "hash": "a0621f0816ee80934307d008a481a68d595ccdf419d5f57c92a1ebe82d07d340"
+  },
+  {
+   "name": "khozyain",
+   "hash": "780bb998e0f25765395aeaabb67fe45f16f6087a0c6fb6b028fba264ff3a791c"
+  },
+  {
+   "name": "language-through-the-ages",
+   "hash": "bd1d6d0c4b6d42a745e9fa0def89e93c3137570ab3eff6111ac1ec2bd2fae37f"
+  },
+  {
+   "name": "lean-canon",
+   "hash": "3d926ab6bae3e67e934cac324ca26c8f7f2f5713fce07bb58dee394d86157b59"
+  },
+  {
+   "name": "lex-domus",
+   "hash": "4926b3b240cb5aa835ed45b5604837752c20aee103f506d8189c633e49560608"
+  },
+  {
+   "name": "lex-naturae",
+   "hash": "d9a4220807d9784b7accefe55fbd64922b0c9d73b947bc44c77eafb6e4b60b89"
+  },
+  {
+   "name": "lfs-core",
+   "hash": "8b295e4bf241e936af78fc09b21b37d022816f4a8217f2bf6851bceec9fac7e0"
+  },
+  {
+   "name": "linguistic-code",
+   "hash": "ff5c35ab7719a757e42f2e4a667538b3cd9e9cc3de9bfd69233909979f097941"
+  },
+  {
+   "name": "markitdown",
+   "hash": "45ce8d2f592c9021f47dce13600da787b425f2ee8f02ddf06e44b8274ef0d666"
+  },
+  {
+   "name": "meta",
+   "hash": "1e163238e142834813886b25a7592c670cb178c532b4554c4d12b92473863d92"
+  },
+  {
+   "name": "meta-layer-kit",
+   "hash": "4184a0823df2693134f4b35f4baa6bc9d29743acfc88d1338d0a7ebbf2141cb2"
+  },
+  {
+   "name": "nemoy-svidetel",
+   "hash": "8ca4ba1fd073529d4c94154c584e4f667048170f149bfc1a27882ae9ba1f4295"
+  },
+  {
+   "name": "neutral-browser",
+   "hash": "b0de5f29c3fa7c8120dc175e44bfa1376841f0e5bcfeaa60feaa768084365b26"
+  },
+  {
+   "name": "noosetka",
+   "hash": "7f57acda311e82eefd6cc974d6a52f74438a1e675711a7c0f57a46ee1f4cda13"
+  },
+  {
+   "name": "nous",
+   "hash": "9219d8358f892d9e08665fb74e0325c18daa2882dec77d0f42b25b938b01be58"
+  },
+  {
+   "name": "os-forge",
+   "hash": "a0f0c7b3ed53edb309ca692c0d9b293a0ef5d6ad185f41cc3d0376d6331c805e"
+  },
+  {
+   "name": "polimat-hub",
+   "hash": "7186714886ff5d117064c81d3e5492e60b1851f0978229ed3038f54603af6025"
+  },
+  {
+   "name": "polimat-task174",
+   "hash": "a884e6d60ac4097a1b0b4daf3d5dcfcc60f683fc65218869ae5e33fbc69a4ecb"
+  },
+  {
+   "name": "polymat-hive",
+   "hash": "96c65ab80a74a3b453370b2db80721a3e9a2a0da89d1e7cdb989a0efce602b0f"
+  },
+  {
+   "name": "polymath-atlas",
+   "hash": "e482ab6906daadb2e1b7a156c4a9a8296e3687fde72b092316ed6a35f0917757"
+  },
+  {
+   "name": "polymath-atlas-v107",
+   "hash": "9e2c5605dacf55b2fd68acc741b2f01434f7d26cafa7caf7bfc6230c21f55d6d"
+  },
+  {
+   "name": "polymath-core",
+   "hash": "3d7d9accd4d5052bd15b857f88fd369658f84ca6cc3fef9d1ba132938341f8f2"
+  },
+  {
+   "name": "polymath-gen",
+   "hash": "c0b61ea9c443033d674e9c5ad106b08afb9b6a87e1789a4132ce18ff7986fd2b"
+  },
+  {
+   "name": "polymath-multiagent",
+   "hash": "a804046020eeef8813323cd4114636907a36533997e7be21f0d294703a42cb05"
+  },
+  {
+   "name": "polymath-os",
+   "hash": "0ca17f8b4601d25027aa6328c01007f08d21ab65d9954aa313ebe3f5636faefb"
+  },
+  {
+   "name": "polymath-stckg-core",
+   "hash": "26f162c58415f38fb98dc2881b18144ac47c3a804d91339b2004381073a5322b"
+  },
+  {
+   "name": "polymath-tools-atlas",
+   "hash": "4c39d20bd6af837f71ac1781123d23225978922ff387c86e0766ba3b835091df"
+  },
+  {
+   "name": "red-thread-debt-audit",
+   "hash": "738246536bc3708b974314056ab9c13659ece7cb2796376b438214717f74cf8f"
+  },
+  {
+   "name": "release-vault",
+   "hash": "494dd2efef3c3883fec2128fc65b86bdb9c29efe031c057ba59f741717d3ed9d"
+  },
+  {
+   "name": "relomat",
+   "hash": "acf2518a7fd4acd1b1ed76222247b172843b454a9e13027578990cffad131705"
+  },
+  {
+   "name": "rent-mechanism-q43",
+   "hash": "d37a8fbbbc87f017ba4a98c44d02bf938299c009e495121e062af497403f06d4"
+  },
+  {
+   "name": "repo-doctrine",
+   "hash": "2274ff600e5e3f3e3d3c7149ea49828486e5c36d7f504f22660f218358ee3288"
+  },
+  {
+   "name": "repo-seed",
+   "hash": "de07258dc4f5946bd0e2af1473cf4eb4182540987f82ec03d11092d11d3533f1"
+  },
+  {
+   "name": "revo",
+   "hash": "9eb83e26cdc7a79e7df8ec6d0b46a775e046291ab8c6928c8e1adc0cbd6dfbeb"
+  },
+  {
+   "name": "rtynbirf",
+   "hash": "d846f50f08c1360dea81b5493286ee832d95190767871912e7f5c9dbbf66843b"
+  },
+  {
+   "name": "rtynbirf.github.io",
+   "hash": "d273d2c45a682faa2b5eae66eb22f98d4405c643768c6c8b8014eddc1bb0b464"
+  },
+  {
+   "name": "rumu",
+   "hash": "e25744beaef64ad6c5437f8b190406099455ddfdc0a1a9105c679684d1e9107a"
+  },
+  {
+   "name": "runtime-protocol",
+   "hash": "ad9e4317fcad3ade3129ff946035a7e0234cc9eb958301b2b187c14e62c53442"
+  },
+  {
+   "name": "ruvson",
+   "hash": "179468d0d334504f4752490c1288de125220c93e467685ca12d65343cf1e3b28"
+  },
+  {
+   "name": "ruvson-lyrics",
+   "hash": "ddeca7cfed5320981e6bf0087740dc056c36da009d72433a605af532cab82fd4"
+  },
+  {
+   "name": "ruvson-rse2",
+   "hash": "0d70632812cb36cc9cbf07831723683780e47dc1e98e1c6318ff8fef573c4713"
+  },
+  {
+   "name": "singulyar",
+   "hash": "b04e18c55171659f094d9e410ff899bfd027a966f8eec1f051800a447990ae87"
+  },
+  {
+   "name": "singulyar-a0-audit",
+   "hash": "d2f9950c58669e2ca12dfcf83258495f85b01174e7f8595dd91dcc5cb8df8444"
+  },
+  {
+   "name": "singulyar-llm",
+   "hash": "459de4126c0b9d0ea6c5687799441e0610c09589a02659b24697520a06d3e29e"
+  },
+  {
+   "name": "task-graph-propagator",
+   "hash": "2e60d7c2423cf0064b1b01822520e7646af2c5f8d3a81e593221edb610e614db"
+  },
+  {
+   "name": "uace",
+   "hash": "d42629864b989e55c465dccaf84b742825d433e88f291f882c2b514848e2330e"
+  },
+  {
+   "name": "uace-pml",
+   "hash": "acb38501d820c486bd7e342a5ad9ef090dbd1cc32ad9f51bc76050d3b4e01722"
+  },
+  {
+   "name": "uace-polymat",
+   "hash": "2f0a0a18becd529b2b90ed742161c6fa71b144eebad573904c1ca3af4dbe9f51"
+  },
+  {
+   "name": "universal-agent",
+   "hash": "39de7a4df9fd4c0d968fcfa7c332de5a32a549dd76519e15efd9092ced8feb14"
+  },
+  {
+   "name": "voice-atlas-llm",
+   "hash": "316d2de26112e98b9cd10bda4949b1533916d0a949b94dc02a46d1c0498c936c"
+  },
+  {
+   "name": "web-evolution-1991-2026",
+   "hash": "9244559d293106cc0c38df641465f8fce6d626100f511f2a8219cf63d4a8ca2d"
+  },
+  {
+   "name": "windows-chronicle",
+   "hash": "1d96419185ba27170bf599249e7bcaf3be74d2cfb7931f01adf0f9ff14eea3bc"
+  },
+  {
+   "name": "yazyk-skvoz-epohi",
+   "hash": "de0df46af273e6d90efb2731a14536ac56381bd3680d442fbe68512e93167bdd"
+  }
+ ],
+ "flesh": [
+  {
+   "name": "cell-rs",
+   "desc": "Первая Rust-клетка роя: ядро контура сверки — Tolerance/reconcile/Phase, sha256, байт-цепь. Кровь одна во всех телах.",
+   "lang": "Python",
+   "cluster": "SWARM"
+  },
+  {
+   "name": "code",
+   "desc": "Код дома: скрипты и снипеты — место по канону §4",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "global-video-platforms-registry",
+   "desc": "Верифицированный реестр 1071 видеоплатформ (1032 активных) — окт 2026. CSV/JSON/XLSX/PDF + методология + evidence",
+   "lang": "Python",
+   "cluster": "ATLASES"
+  },
+  {
+   "name": "polimat-hub",
+   "desc": "POLIMAT-HUB: место сверок мультиагента-архитектора. Архитектура, журнал операций, пломбы, stdlib-инструменты.",
+   "lang": "Python",
+   "cluster": "HUB"
+  },
+  {
+   "name": "runtime-protocol",
+   "desc": "Клетка роя cell-swarm: исполнимая модель динамики узла (уравнение ρ̇, GENESIS_EXEC, VOLATILE_META, CANCER_FILTER). stdlib-only, офлайн.",
+   "lang": "Python",
+   "cluster": "SWARM"
+  }
+ ]
+}
