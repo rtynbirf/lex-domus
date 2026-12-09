@@ -40,7 +40,7 @@ MIXED; философия не получает эмпирических ста�
 
 - `repo_count` — число репо аккаунта по API против заявленного (unit: count)
 - `mirror_fullness` — полнота зеркала: множество .git в mirror против множества узлов NODES.json
-- `repo_desc` — самоописание узла (hologram: «64 репо вселенной»)
+- `repo_desc` — самоописание узла (hologram: «91 репо вселенной», n=91; пересчёт 2026-12-09)
 - `repo_api` — живость узла: GET /repos/rtynbirf/{name} == 200 (флот, 86 проб)
 - `pytest` — запуск тестового набора lex-naturae, лог в evidence/pytest_last.log
 - `grep_local` — поиск паттерна в клонах (там, где клоны есть; иначе NOT_RUN честно)
