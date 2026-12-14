@@ -1,0 +1,3 @@
+# CODEOWNERS тела «lex-domus» — владельцы обязательны к ревью
+*       @rtynbirf
+/.github/  @rtynbirf
